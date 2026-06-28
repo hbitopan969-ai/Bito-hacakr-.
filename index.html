@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BITO | CYBER HUB</title>
+    <style>
+        /* अल्ट्रा प्रो मैक्स हैकर थीम */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #030708;
+            font-family: 'Courier New', Courier, monospace;
+            color: #00ff66;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* बैकग्राउंड का डिजिटल ग्रिड और मैट्रिक्स वाइब */
+        body::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0, 255, 102, 0.03) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(0, 255, 102, 0.03) 1px, transparent 1px);
+            background-size: 20px 20px;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        /* मेन हैकर टर्मिनल कंसोल */
+        .hacker-console {
+            background: rgba(5, 15, 10, 0.85);
+            border: 2px solid #00ff66;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 550px;
+            padding: 30px;
+            box-shadow: 0 0 30px rgba(0, 255, 102, 0.2),
+                        inset 0 0 15px rgba(0, 255, 102, 0.1);
+            position: relative;
+            z-index: 2;
+            backdrop-filter: blur(8px);
+        }
+
+        /* कंसोल का टॉप बार */
+        .console-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 255, 102, 0.3);
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        .dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ff5f56;
+        }
+        .dot:nth-child(2) { background: #ffbd2e; }
+        .dot:nth-child(3) { background: #27c93f; }
+
+        .title {
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-shadow: 0 0 8px #00ff66;
+        }
+
+        /* प्रोफाइल नाम */
+        .profile-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .alias {
+            font-size: 2.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: #ffffff;
+            text-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+            margin: 0;
+            animation: glitch 2s infinite;
+        }
+
+        .status {
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 5px;
+        }
+
+        /* हैकर मेनू बटन्स */
+        .menu-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .hacker-btn {
+            background: rgba(0, 255, 102, 0.05);
+            border: 1px solid #00ff66;
+            padding: 15px 20px;
+            border-radius: 6px;
+            color: #00ff66;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .hacker-btn::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 102, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .hacker-btn:hover::before {
+            left: 100%;
+        }
+
+        .hacker-btn:hover {
+            background: #00ff66;
+            color: #000000;
+            box-shadow: 0 0 15px #00ff66;
+            font-weight: 900;
+        }
+
+        .btn-tag {
+            font-size: 0.8rem;
+            border: 1px solid currentColor;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* लाइव कोडिंग कंसोल एनीमेशन इफेक्ट */
+        .terminal-logs {
+            background: #010405;
+            border: 1px solid rgba(0, 255, 102, 0.2);
+            border-radius: 6px;
+            padding: 15px;
+            margin-top: 25px;
+            font-size: 0.8rem;
+            color: #00aa44;
+            max-height: 100px;
+            overflow-y: hidden;
+            text-align: left;
+        }
+
+        /* ग्लिच एनीमेशन */
+        @keyframes glitch {
+            0% { text-shadow: 0 0 10px #00ff66; }
+            50% { text-shadow: -2px 2px 12px #ff0055, 2px -2px 12px #00ff66; }
+            100% { text-shadow: 0 0 10px #00ff66; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hacker-console">
+        <!-- टॉप हेडर बार -->
+        <div class="console-header">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <div class="title">SYSTEM_OVERRIDE.EXE</div>
+            <div style="width: 50px;"></div>
+        </div>
+
+        <!-- मुख्य प्रोफाइल -->
+        <div class="profile-section">
+            <h1 class="alias">BY: BITO</h1>
+            <div class="status">SYSTEM STATUS: <span style="color: #fff; animation: glitch 1s infinite;">ONLINE</span></div>
+        </div>
+
+        <!-- हैकर स्टाइल ग्रिड बटन्स -->
+        <div class="menu-grid">
+            <button class="hacker-btn" onclick="runLog('WhatsApp Link Connected.')">
+                <span>☠️ WHATSAPP HACKER</span>
+                <span class="btn-tag">v4.2</span>
+            </button>
+
+            <button class="hacker-btn" onclick="runLog('Instagram Handshake Initiated.')">
+                <span>⚡ INSTAGRAM HACKER</span>
+                <span class="btn-tag">BYPASS</span>
+            </button>
+
+            <button class="hacker-btn" onclick="runLog('Facebook Security Override Sent.')">
+                <span>🔥 FACEBOOK HACKER</span>
+                <span class="btn-tag">ULTRA</span>
+            </button>
+
+            <button class="hacker-btn" onclick="runLog('Twitter Database Scan Started.')">
+                <span>🛸 TWITTER HACKER</span>
+                <span class="btn-tag">PRO_MAX</span>
+            </button>
+        </div>
+
+        <!-- नीचे का लाइव एक्शन लॉग बॉक्स -->
+        <div class="terminal-logs" id="logBox">
+            root@bito_cyber:~# system initialized.<br>
+            root@bito_cyber:~# ready to deploy commands...
+        </div>
+    </div>
+
+    <script>
+        // बटन्स पर क्लिक करने से लाइव टर्मिनल की तरह लाइन्स बदलने का इफेक्ट
+        function runLog(message) {
+            const logBox = document.getElementById('logBox');
+            const timestamp = new Date().toLocaleTimeString();
+            logBox.innerHTML += `<br><span style="color: #fff;">[${timestamp}]</span> root@bito_cyber:~# ${message}... <span style="color: #ff0055;">SUCCESS</span>`;
+            
+            // हमेशा नीचे ऑटो-स्क्रॉल करने के लिए
+            logBox.scrollTop = logBox.scrollHeight;
+        }
+    </script>
+</body>
+</html>
